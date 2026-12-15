@@ -194,6 +194,8 @@ job("grg_cstm/grg_cstm_apt", "Weapon Aptitude + weapon types",
        for t, (y0, y1) in zip(_APT, _APT_ROWS)])
 
 panel_header("grg_cstm/grg_cstm_spec/grg_cstm_spec", "Machine Specs", 16, 167, 38, right=None)
+# Option list panel: same header as grg_build_finish_op, shifted by (-134, -12).
+panel_header("grg_cstm/grg_cstm_sublist", "Option List", 16, 167, 38, right=None)
 
 # Stat names as separate strips (256x32, transparent background)
 for n, en in enumerate(STATS, 1):
