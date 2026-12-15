@@ -32,7 +32,7 @@ Read it before working on dumping, formats, fonts, the eboot or releases.
   `scripts/eboot_text.py` patches them in place for 1.00 and 1.02 (`text/eboot.csv`). It also applies
   `CODE_PATCHES` (byte-pattern instruction changes), currently one: the title screen shows the built-in English portal
   line instead of the Japanese notice downloaded from the GUNDAM PERFECT GAMES server.
-- Many UI labels are baked into textures (`GP/ui/ui_dds/*`, DXT1/DXT5): 346 redrawn (`scripts/draw_ui.py`,
+- Many UI labels are baked into textures (`GP/ui/ui_dds/*`, DXT1/DXT5): 347 redrawn (`scripts/draw_ui.py`,
   `scripts/uidraw/`), injected by `scripts/build_images.py`. 24 of them exist only as loose entries in 000: run
   `python -E -P scripts/export_tex.py --ui` before `draw_ui.py` on a fresh checkout. See notes/images.md.
 - Optional home-screen title: `tools/rename_title.py` (app.db or param.sfo), also in the web patcher.
@@ -57,8 +57,9 @@ Read it before working on dumping, formats, fonts, the eboot or releases.
   such as movies), lays it out as `build/rePatch/PCSG00126/` and makes xdelta patches (`-B 2147483648`: the source
   window must cover the 1.5 GB archive) into `release/` and `docs/patcher/patches/` (web patcher, git-ignored). One
   eboot patch per game version (from FAGDec's ELF). Players: `scripts/apply_patches.py` or the web patcher
-  (`docs/`); `node scripts/test_web_patcher.mjs` tests the web patcher against the dump. **v0.1.0 published 2026-11-27**
-  (GitHub Release with the zip; web patcher on GitHub Pages, `main` /docs).
+  (`docs/`); `node scripts/test_web_patcher.mjs` tests the web patcher against the dump. **v0.1.0 published 2026-11-27**,
+  **v0.1.1 2026-12-15** (Customize Option List header) (GitHub Release with the zip; web patcher on GitHub Pages,
+  `main` /docs).
 - Changing names in the data tables in the 002 bundles (`GP/csv`, `GP/unitData`, `GP/map`) works on a real Vita
   (the one crash was on Vita3K OpenGL). The build still keeps tables from growing.
 - Dump layout: `dump/app/PCSG00126`, `dump/patch/PCSG00126`, `dump/eboot/{app,patch}/eboot.bin.elf` (git-ignored).
