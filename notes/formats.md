@@ -186,7 +186,7 @@ TREASURE LIST. Needs the image work (find the texture, decode DXT, redraw, re-en
 
 ## Gundam Breaker 3
 
-Read only as the source for terms (notes/terms.md). Dump: `dump_gb3/app/PCSH10042/` (Vita, Asia, English + Korean;
+Read only as the source for terms (notes/terms.md). Dump: `../gundam-breaker-2-vita-en/dump_gb3/app/PCSH10042/` (Vita, Asia, English + Korean;
 no update). Checked 2026-11-08.
 
 - Same engine and layout (`masterPSP2/GxArchivedFile000-002.dat`, `finalizedPSP2/` for movies, sound, shaders),

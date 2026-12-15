@@ -63,7 +63,7 @@ Read it before working on dumping, formats, fonts, the eboot or releases.
 - Changing names in the data tables in the 002 bundles (`GP/csv`, `GP/unitData`, `GP/map`) works on a real Vita
   (the one crash was on Vita3K OpenGL). The build still keeps tables from growing.
 - Dump layout: `dump/app/PCSG00126`, `dump/patch/PCSG00126`, `dump/eboot/{app,patch}/eboot.bin.elf` (git-ignored).
-- GB3 English (PCSH10042) is dumped in `dump_gb3/` as the terms source: little-endian GDAT, no Japanese text
+- GB3 English (PCSH10042) is dumped in `../gundam-breaker-2-vita-en/dump_gb3/` as the terms source: little-endian GDAT, no Japanese text
   tables (see notes/formats.md). Terms checked against it have status `gb3` in notes/terms.csv.
 - Pillow lives in user site-packages, which `-I` hides: run image scripts with `python -E -P` instead.
 
